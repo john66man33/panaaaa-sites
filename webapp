@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>my website</title>
+    <link rel="stylesheet" href="style.css">
+    <style> 
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            overflow: hidden;
+        }
+      h2{
+        color:rgb(190, 102, 30);
+        font-size: 24px;
+      }   
+h1 {
+    color: rgba(77, 95, 143, 0.225);
+    font-size: 24px;
+    text-align: center;
+    margin-top: 20px;
+}
+input [type="button"] {
+    background-color: #0a0306;
+    color: rgb(198, 104, 179);
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#bg-video {
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    z-index: -1;
+}
+        
+        .content {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: white;
+            text-align: center;
+        }
+    </style>
+
+</head>
+<body>
+<center>
+        <h2> <i>Welcome to the sites </i></h2>  
+<p>
+   <h1> catch it </h1>
+</p>
+        
+        <h5><a href="  " click to start<input type="click" </h5>
+     </center>
+    <video autoplay muted loop playsinline id="bg-video">
+        <source src="anime01.mp4" type="video/mp4">
+    </video>
+
+    <div class="content">  
+        <h1>Welcome user </h1>
+        <p>  this is my first website</p>
+    </div>
+
+</body>
+</html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>enter app</title>
+    <style>
+        
+    </style>
+</head>
+<body bgcolor="FFB6C1">
+    
+<audio id="bgMusic" loop>
+    <source src="tuturooo.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+</audio>
+
+<script>
+const music = document.getElementById("bgMusic");
+
+function startMusic() {
+    music.play().catch(error => {
+        console.log("Playback failed:", error);
+    });
+
+    // Remove the event listener so it only runs once
+    document.removeEventListener("click", startMusic);
+}
+
+// Listen for the first click anywhere on the page
+document.addEventListener("click", startMusic);
+</script>
+<center>
+   <a href="ram02.html"> <input type="button" value="Next" > </a> 
+</center>
+</body>
+</html>
